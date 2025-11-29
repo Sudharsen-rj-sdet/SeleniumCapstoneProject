@@ -1,0 +1,19 @@
+-------------------------------------------------------------------------------
+Test set: TestSuite
+-------------------------------------------------------------------------------
+Tests run: 12, Failures: 5, Errors: 0, Skipped: 0, Time elapsed: 458.083 s <<< FAILURE! - in TestSuite
+runScenario(testrunner)  Time elapsed: 31.124 s  <<< FAILURE!
+java.lang.AssertionError: expected [Invalid zipcode entered] but found [You're almost done! Give us some information about you.]
+
+runScenario(testrunner)  Time elapsed: 38.053 s  <<< FAILURE!
+java.lang.AssertionError: expected [Invalid age entered] but found [Last Screen! Give us some information about your automobile.]
+
+runScenario(testrunner)  Time elapsed: 89.217 s  <<< FAILURE!
+java.lang.AssertionError: expected [Purchase failed , please try again] but found [Congratulations!]
+
+runScenario(testrunner)  Time elapsed: 17.969 s  <<< FAILURE!
+java.lang.AssertionError: expected [Non-existing email,please try again] but found [Sudharsen R J]
+
+runScenario(testrunner)  Time elapsed: 32.531 s  <<< FAILURE!
+java.lang.AssertionError: expected [Invalid register credentails] but found [Thank you for signup!]
+

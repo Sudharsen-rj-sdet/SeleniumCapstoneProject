@@ -1,0 +1,207 @@
+<html>
+<head>
+<title>TestNG:  Test</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Test</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>7/5/0</td>
+</tr><tr>
+<td>Started on:</td><td>Sat Nov 29 22:54:19 IST 2025</td>
+</tr>
+<tr><td>Total time:</td><td>456 seconds (456769 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-failed'>
+<tr><td colspan='4' align='center'><b>FAILED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='testrunner.runScenario()'><b>runScenario</b><br>Test class: testrunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Entering a invalid zip", "Optional[Booking]"</td>
+<td><div><pre>java.lang.AssertionError: expected [Invalid zipcode entered] but found [You&apos;re almost done! Give us some information about you.]
+	at stepdefinition.tc8_invalidzipinautoquote.system_display_error(tc8_invalidzipinautoquote.java:75)
+	at ✽.system display error(file:///C:/Users/Administrator/Documents/selenium%20demo/Insurance/features/autoquote.feature:9)
+... Removed 5 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1493883713", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1493883713'><pre>java.lang.AssertionError: expected [Invalid zipcode entered] but found [You&apos;re almost done! Give us some information about you.]
+	at org.testng.Assert.fail(Assert.java:97)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:136)
+	at org.testng.Assert.assertEquals(Assert.java:118)
+	at org.testng.Assert.assertEquals(Assert.java:575)
+	at org.testng.Assert.assertEquals(Assert.java:585)
+	at stepdefinition.tc8_invalidzipinautoquote.system_display_error(tc8_invalidzipinautoquote.java:75)
+	at ✽.system display error(file:///C:/Users/Administrator/Documents/selenium%20demo/Insurance/features/autoquote.feature:9)
+</pre></div></td>
+<td>31</td>
+<td>testrunner@6aaceffd</td></tr>
+<tr>
+<td title='testrunner.runScenario()'><b>runScenario</b><br>Test class: testrunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Entering a invalid age", "Optional[Booking]"</td>
+<td><div><pre>java.lang.AssertionError: expected [Invalid age entered] but found [Last Screen! Give us some information about your automobile.]
+	at stepdefinition.tc9_invalidage.system_display_age_as_error(tc9_invalidage.java:91)
+	at ✽.system display age as error(file:///C:/Users/Administrator/Documents/selenium%20demo/Insurance/features/autoquote.feature:19)
+... Removed 5 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1619543326", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1619543326'><pre>java.lang.AssertionError: expected [Invalid age entered] but found [Last Screen! Give us some information about your automobile.]
+	at org.testng.Assert.fail(Assert.java:97)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:136)
+	at org.testng.Assert.assertEquals(Assert.java:118)
+	at org.testng.Assert.assertEquals(Assert.java:575)
+	at org.testng.Assert.assertEquals(Assert.java:585)
+	at stepdefinition.tc9_invalidage.system_display_age_as_error(tc9_invalidage.java:91)
+	at ✽.system display age as error(file:///C:/Users/Administrator/Documents/selenium%20demo/Insurance/features/autoquote.feature:19)
+</pre></div></td>
+<td>38</td>
+<td>testrunner@6aaceffd</td></tr>
+<tr>
+<td title='testrunner.runScenario()'><b>runScenario</b><br>Test class: testrunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Attempt a purchase with invalid details", "Optional[Booking]"</td>
+<td><div><pre>java.lang.AssertionError: expected [Purchase failed , please try again] but found [Congratulations!]
+	at stepdefinition.tc11_invalidpurchasedetails.system_displays_purchase_failed(tc11_invalidpurchasedetails.java:99)
+	at ✽.system displays purchase failed(file:///C:/Users/Administrator/Documents/selenium%20demo/Insurance/features/autoquote.feature:42)
+... Removed 5 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace871115788", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace871115788'><pre>java.lang.AssertionError: expected [Purchase failed , please try again] but found [Congratulations!]
+	at org.testng.Assert.fail(Assert.java:97)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:136)
+	at org.testng.Assert.assertEquals(Assert.java:118)
+	at org.testng.Assert.assertEquals(Assert.java:575)
+	at org.testng.Assert.assertEquals(Assert.java:585)
+	at stepdefinition.tc11_invalidpurchasedetails.system_displays_purchase_failed(tc11_invalidpurchasedetails.java:99)
+	at ✽.system displays purchase failed(file:///C:/Users/Administrator/Documents/selenium%20demo/Insurance/features/autoquote.feature:42)
+</pre></div></td>
+<td>89</td>
+<td>testrunner@6aaceffd</td></tr>
+<tr>
+<td title='testrunner.runScenario()'><b>runScenario</b><br>Test class: testrunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Login with invalid values", "Optional[Login user]"</td>
+<td><div><pre>java.lang.AssertionError: expected [Non-existing email,please try again] but found [Sudharsen R J]
+	at stepdefinition.tc2_invalidlogin.system_displays_the_error_message(tc2_invalidlogin.java:65)
+	at ✽.system displays the error message(file:///C:/Users/Administrator/Documents/selenium%20demo/Insurance/features/login.feature:15)
+... Removed 5 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1962189498", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1962189498'><pre>java.lang.AssertionError: expected [Non-existing email,please try again] but found [Sudharsen R J]
+	at org.testng.Assert.fail(Assert.java:97)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:136)
+	at org.testng.Assert.assertEquals(Assert.java:118)
+	at org.testng.Assert.assertEquals(Assert.java:575)
+	at org.testng.Assert.assertEquals(Assert.java:585)
+	at stepdefinition.tc2_invalidlogin.system_displays_the_error_message(tc2_invalidlogin.java:65)
+	at ✽.system displays the error message(file:///C:/Users/Administrator/Documents/selenium%20demo/Insurance/features/login.feature:15)
+</pre></div></td>
+<td>17</td>
+<td>testrunner@6aaceffd</td></tr>
+<tr>
+<td title='testrunner.runScenario()'><b>runScenario</b><br>Test class: testrunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "User registers with invalid details", "Optional[Registering user]"</td>
+<td><div><pre>java.lang.AssertionError: expected [Invalid register credentails] but found [Thank you for signup!]
+	at stepdefinition.tc4_invalidregister.system_display_the_error_message_as_invalid_credentials(tc4_invalidregister.java:97)
+	at ✽.system display the error message as invalid credentials(file:///C:/Users/Administrator/Documents/selenium%20demo/Insurance/features/register.feature:28)
+... Removed 5 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace524323510", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace524323510'><pre>java.lang.AssertionError: expected [Invalid register credentails] but found [Thank you for signup!]
+	at org.testng.Assert.fail(Assert.java:97)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:136)
+	at org.testng.Assert.assertEquals(Assert.java:118)
+	at org.testng.Assert.assertEquals(Assert.java:575)
+	at org.testng.Assert.assertEquals(Assert.java:585)
+	at stepdefinition.tc4_invalidregister.system_display_the_error_message_as_invalid_credentials(tc4_invalidregister.java:97)
+	at ✽.system display the error message as invalid credentials(file:///C:/Users/Administrator/Documents/selenium%20demo/Insurance/features/register.feature:28)
+</pre></div></td>
+<td>32</td>
+<td>testrunner@6aaceffd</td></tr>
+</table><p>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='testrunner.runScenario()'><b>runScenario</b><br>Test class: testrunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Search agents with valid zipcode", "Optional[Seraching agents]"</td>
+<td></td>
+<td>26</td>
+<td>testrunner@6aaceffd</td></tr>
+<tr>
+<td title='testrunner.runScenario()'><b>runScenario</b><br>Test class: testrunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Search agents with invalid zipcode", "Optional[Seraching agents]"</td>
+<td></td>
+<td>25</td>
+<td>testrunner@6aaceffd</td></tr>
+<tr>
+<td title='testrunner.runScenario()'><b>runScenario</b><br>Test class: testrunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Search agents with valid lastname", "Optional[Seraching agents]"</td>
+<td></td>
+<td>25</td>
+<td>testrunner@6aaceffd</td></tr>
+<tr>
+<td title='testrunner.runScenario()'><b>runScenario</b><br>Test class: testrunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Making a purchase", "Optional[Booking]"</td>
+<td></td>
+<td>64</td>
+<td>testrunner@6aaceffd</td></tr>
+<tr>
+<td title='testrunner.runScenario()'><b>runScenario</b><br>Test class: testrunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "User able to start new quote after entering details", "Optional[Booking]"</td>
+<td></td>
+<td>55</td>
+<td>testrunner@6aaceffd</td></tr>
+<tr>
+<td title='testrunner.runScenario()'><b>runScenario</b><br>Test class: testrunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Login with valid values", "Optional[Login user]"</td>
+<td></td>
+<td>14</td>
+<td>testrunner@6aaceffd</td></tr>
+<tr>
+<td title='testrunner.runScenario()'><b>runScenario</b><br>Test class: testrunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "User registers with valid details", "Optional[Registering user]"</td>
+<td></td>
+<td>35</td>
+<td>testrunner@6aaceffd</td></tr>
+</table><p>
+</body>
+</html>

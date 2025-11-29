@@ -1,0 +1,308 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="12" passed="7" failed="5" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-29T22:54:19 IST" name="Suite" finished-at="2025-11-29T23:01:55 IST" duration-ms="456816">
+    <groups>
+      <group name="cucumber">
+        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper, io.cucumber.testng.FeatureWrapper)[pri:0, instance:testrunner@6aaceffd]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
+      </group> <!-- cucumber -->
+    </groups>
+    <test started-at="2025-11-29T22:54:19 IST" name="Test" finished-at="2025-11-29T23:01:55 IST" duration-ms="456769">
+      <class name="testrunner">
+        <test-method is-config="true" signature="setUpClass()[pri:0, instance:testrunner@6aaceffd]" started-at="2025-11-29T22:54:19 IST" name="setUpClass" finished-at="2025-11-29T22:54:19 IST" duration-ms="546" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpClass -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper, io.cucumber.testng.FeatureWrapper)[pri:0, instance:testrunner@6aaceffd]" started-at="2025-11-29T22:54:19 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-11-29T22:54:46 IST" duration-ms="26788" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Search agents with valid zipcode"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Optional[Seraching agents]"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper, io.cucumber.testng.FeatureWrapper)[pri:0, instance:testrunner@6aaceffd]" started-at="2025-11-29T22:54:46 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-11-29T22:55:11 IST" duration-ms="25351" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Search agents with invalid zipcode"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Optional[Seraching agents]"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper, io.cucumber.testng.FeatureWrapper)[pri:0, instance:testrunner@6aaceffd]" started-at="2025-11-29T22:55:11 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-11-29T22:55:37 IST" duration-ms="25806" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Search agents with valid lastname"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Optional[Seraching agents]"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper, io.cucumber.testng.FeatureWrapper)[pri:0, instance:testrunner@6aaceffd]" started-at="2025-11-29T22:55:37 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-11-29T22:56:08 IST" duration-ms="31120" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Entering a invalid zip"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Optional[Booking]"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[expected [Invalid zipcode entered] but found [You're almost done! Give us some information about you.]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: expected [Invalid zipcode entered] but found [You're almost done! Give us some information about you.]
+at org.testng.Assert.fail(Assert.java:97)
+at org.testng.Assert.assertEqualsImpl(Assert.java:136)
+at org.testng.Assert.assertEquals(Assert.java:118)
+at org.testng.Assert.assertEquals(Assert.java:575)
+at org.testng.Assert.assertEquals(Assert.java:585)
+at stepdefinition.tc8_invalidzipinautoquote.system_display_error(tc8_invalidzipinautoquote.java:75)
+at ✽.system display error(file:///C:/Users/Administrator/Documents/selenium%20demo/Insurance/features/autoquote.feature:9)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper, io.cucumber.testng.FeatureWrapper)[pri:0, instance:testrunner@6aaceffd]" started-at="2025-11-29T22:56:08 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-11-29T22:56:46 IST" duration-ms="38053" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Entering a invalid age"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Optional[Booking]"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[expected [Invalid age entered] but found [Last Screen! Give us some information about your automobile.]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: expected [Invalid age entered] but found [Last Screen! Give us some information about your automobile.]
+at org.testng.Assert.fail(Assert.java:97)
+at org.testng.Assert.assertEqualsImpl(Assert.java:136)
+at org.testng.Assert.assertEquals(Assert.java:118)
+at org.testng.Assert.assertEquals(Assert.java:575)
+at org.testng.Assert.assertEquals(Assert.java:585)
+at stepdefinition.tc9_invalidage.system_display_age_as_error(tc9_invalidage.java:91)
+at ✽.system display age as error(file:///C:/Users/Administrator/Documents/selenium%20demo/Insurance/features/autoquote.feature:19)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper, io.cucumber.testng.FeatureWrapper)[pri:0, instance:testrunner@6aaceffd]" started-at="2025-11-29T22:56:46 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-11-29T22:57:50 IST" duration-ms="64005" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Making a purchase"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Optional[Booking]"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper, io.cucumber.testng.FeatureWrapper)[pri:0, instance:testrunner@6aaceffd]" started-at="2025-11-29T22:57:50 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-11-29T22:59:20 IST" duration-ms="89218" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Attempt a purchase with invalid details"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Optional[Booking]"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[expected [Purchase failed , please try again] but found [Congratulations!]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: expected [Purchase failed , please try again] but found [Congratulations!]
+at org.testng.Assert.fail(Assert.java:97)
+at org.testng.Assert.assertEqualsImpl(Assert.java:136)
+at org.testng.Assert.assertEquals(Assert.java:118)
+at org.testng.Assert.assertEquals(Assert.java:575)
+at org.testng.Assert.assertEquals(Assert.java:585)
+at stepdefinition.tc11_invalidpurchasedetails.system_displays_purchase_failed(tc11_invalidpurchasedetails.java:99)
+at ✽.system displays purchase failed(file:///C:/Users/Administrator/Documents/selenium%20demo/Insurance/features/autoquote.feature:42)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper, io.cucumber.testng.FeatureWrapper)[pri:0, instance:testrunner@6aaceffd]" started-at="2025-11-29T22:59:20 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-11-29T23:00:15 IST" duration-ms="55245" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["User able to start new quote after entering details"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Optional[Booking]"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper, io.cucumber.testng.FeatureWrapper)[pri:0, instance:testrunner@6aaceffd]" started-at="2025-11-29T23:00:15 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-11-29T23:00:29 IST" duration-ms="14314" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Login with valid values"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Optional[Login user]"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper, io.cucumber.testng.FeatureWrapper)[pri:0, instance:testrunner@6aaceffd]" started-at="2025-11-29T23:00:29 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-11-29T23:00:47 IST" duration-ms="17969" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Login with invalid values"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Optional[Login user]"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[expected [Non-existing email,please try again] but found [Sudharsen R J]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: expected [Non-existing email,please try again] but found [Sudharsen R J]
+at org.testng.Assert.fail(Assert.java:97)
+at org.testng.Assert.assertEqualsImpl(Assert.java:136)
+at org.testng.Assert.assertEquals(Assert.java:118)
+at org.testng.Assert.assertEquals(Assert.java:575)
+at org.testng.Assert.assertEquals(Assert.java:585)
+at stepdefinition.tc2_invalidlogin.system_displays_the_error_message(tc2_invalidlogin.java:65)
+at ✽.system displays the error message(file:///C:/Users/Administrator/Documents/selenium%20demo/Insurance/features/login.feature:15)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper, io.cucumber.testng.FeatureWrapper)[pri:0, instance:testrunner@6aaceffd]" started-at="2025-11-29T23:00:47 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-11-29T23:01:23 IST" duration-ms="35687" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["User registers with valid details"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Optional[Registering user]"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper, io.cucumber.testng.FeatureWrapper)[pri:0, instance:testrunner@6aaceffd]" started-at="2025-11-29T23:01:23 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-11-29T23:01:55 IST" duration-ms="32536" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["User registers with invalid details"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Optional[Registering user]"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[expected [Invalid register credentails] but found [Thank you for signup!]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: expected [Invalid register credentails] but found [Thank you for signup!]
+at org.testng.Assert.fail(Assert.java:97)
+at org.testng.Assert.assertEqualsImpl(Assert.java:136)
+at org.testng.Assert.assertEquals(Assert.java:118)
+at org.testng.Assert.assertEquals(Assert.java:575)
+at org.testng.Assert.assertEquals(Assert.java:585)
+at stepdefinition.tc4_invalidregister.system_display_the_error_message_as_invalid_credentials(tc4_invalidregister.java:97)
+at ✽.system display the error message as invalid credentials(file:///C:/Users/Administrator/Documents/selenium%20demo/Insurance/features/register.feature:28)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:testrunner@6aaceffd]" started-at="2025-11-29T23:01:55 IST" name="tearDownClass" finished-at="2025-11-29T23:01:55 IST" duration-ms="68" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownClass -->
+      </class> <!-- testrunner -->
+    </test> <!-- Test -->
+    <test started-at="2025-11-29T23:01:55 IST" name="Test1" finished-at="2025-11-29T23:01:55 IST" duration-ms="0">
+      <class name="Utility.report">
+        <test-method is-config="true" signature="beforeSuite()[pri:0, instance:Utility.report@11fc564b]" started-at="2025-11-29T22:54:18 IST" name="beforeSuite" finished-at="2025-11-29T22:54:19 IST" duration-ms="159" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeSuite -->
+        <test-method is-config="true" signature="afterSuite()[pri:0, instance:Utility.report@11fc564b]" started-at="2025-11-29T23:01:55 IST" name="afterSuite" finished-at="2025-11-29T23:01:56 IST" duration-ms="351" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterSuite -->
+      </class> <!-- Utility.report -->
+    </test> <!-- Test1 -->
+  </suite> <!-- Suite -->
+</testng-results>

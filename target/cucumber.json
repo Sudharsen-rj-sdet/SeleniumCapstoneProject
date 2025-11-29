@@ -1,0 +1,1537 @@
+[
+  {
+    "line": 2,
+    "elements": [
+      {
+        "start_timestamp": "2025-11-29T17:24:19.935Z",
+        "line": 3,
+        "name": "Search agents with valid zipcode",
+        "description": "",
+        "id": "seraching-agents;search-agents-with-valid-zipcode",
+        "type": "scenario",
+        "keyword": "Scenario Outline",
+        "steps": [
+          {
+            "result": {
+              "duration": 5592985700,
+              "status": "passed"
+            },
+            "line": 4,
+            "name": "user is in home page",
+            "match": {
+              "location": "stepdefinition.tc5_validzipagentlookup.user_is_in_home_page()"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "duration": 15676269300,
+              "status": "passed"
+            },
+            "line": 5,
+            "name": "user login with valid details as \"rjsudharsen2004@gmail.com\" and \"sudharsen\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"rjsudharsen2004@gmail.com\"",
+                  "offset": 33
+                },
+                {
+                  "val": "\"sudharsen\"",
+                  "offset": 65
+                }
+              ],
+              "location": "stepdefinition.tc5_validzipagentlookup.user_login_with_valid_details_as_and(java.lang.String,java.lang.String)"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 4603333700,
+              "status": "passed"
+            },
+            "line": 6,
+            "name": "user enters valid zipcode as \"78731\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"78731\"",
+                  "offset": 29
+                }
+              ],
+              "location": "stepdefinition.tc5_validzipagentlookup.user_enters_valid_zipcode_as(java.lang.String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 526538000,
+              "status": "passed"
+            },
+            "line": 7,
+            "name": "system displays the agent in particular state",
+            "match": {
+              "location": "stepdefinition.tc5_validzipagentlookup.system_displays_the_agent_in_particular_state()"
+            },
+            "keyword": "Then "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@agent1"
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2025-11-29T17:24:46.553Z",
+        "line": 10,
+        "name": "Search agents with invalid zipcode",
+        "description": "",
+        "id": "seraching-agents;search-agents-with-invalid-zipcode",
+        "type": "scenario",
+        "keyword": "Scenario Outline",
+        "steps": [
+          {
+            "result": {
+              "duration": 4929225800,
+              "status": "passed"
+            },
+            "line": 11,
+            "name": "user in home page",
+            "match": {
+              "location": "stepdefinition.tc6_invalidzipagentlookup.user_in_home_page()"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "duration": 15681758200,
+              "status": "passed"
+            },
+            "line": 12,
+            "name": "user login with details as \"rjsudharsen2004@gmail.com\" and \"sudharsen\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"rjsudharsen2004@gmail.com\"",
+                  "offset": 27
+                },
+                {
+                  "val": "\"sudharsen\"",
+                  "offset": 59
+                }
+              ],
+              "location": "stepdefinition.tc6_invalidzipagentlookup.user_login_with_details_as_and(java.lang.String,java.lang.String)"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 4386967700,
+              "status": "passed"
+            },
+            "line": 13,
+            "name": "user enters invalid zipcode as \"wertygv\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"wertygv\"",
+                  "offset": 31
+                }
+              ],
+              "location": "stepdefinition.tc6_invalidzipagentlookup.user_enters_invalid_zipcode_as(java.lang.String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 303996800,
+              "status": "passed"
+            },
+            "line": 14,
+            "name": "system display message as not avaiable",
+            "match": {
+              "location": "stepdefinition.tc6_invalidzipagentlookup.system_display_message_as_not_avaiable()"
+            },
+            "keyword": "Then "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@agent1"
+          },
+          {
+            "name": "@agent2"
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2025-11-29T17:25:11.884Z",
+        "line": 17,
+        "name": "Search agents with valid lastname",
+        "description": "",
+        "id": "seraching-agents;search-agents-with-valid-lastname",
+        "type": "scenario",
+        "keyword": "Scenario Outline",
+        "steps": [
+          {
+            "result": {
+              "duration": 4972695700,
+              "status": "passed"
+            },
+            "line": 18,
+            "name": "user in HOME page",
+            "match": {
+              "location": "stepdefinition.tc7_validlastname.user_in_HOME_page()"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "duration": 15764416400,
+              "status": "passed"
+            },
+            "line": 19,
+            "name": "user login with DETAILS as \"rjsudharsen2004@gmail.com\" and \"sudharsen\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"rjsudharsen2004@gmail.com\"",
+                  "offset": 27
+                },
+                {
+                  "val": "\"sudharsen\"",
+                  "offset": 59
+                }
+              ],
+              "location": "stepdefinition.tc7_validlastname.user_login_with_DETAILS_as(java.lang.String,java.lang.String)"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 4590530200,
+              "status": "passed"
+            },
+            "line": 20,
+            "name": "user enters last name as \"Taylor\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"Taylor\"",
+                  "offset": 25
+                }
+              ],
+              "location": "stepdefinition.tc7_validlastname.user_enters_last_name_as(java.lang.String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 451578800,
+              "status": "passed"
+            },
+            "line": 21,
+            "name": "system show the particular agent",
+            "match": {
+              "location": "stepdefinition.tc7_validlastname.system_show_the_particular_agent()"
+            },
+            "keyword": "Then "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@agent1"
+          },
+          {
+            "name": "@agent3"
+          }
+        ]
+      }
+    ],
+    "name": "Seraching agents",
+    "description": "",
+    "id": "seraching-agents",
+    "keyword": "Feature",
+    "uri": "file:features/agentlookup.feature",
+    "tags": [
+      {
+        "name": "@agent1",
+        "type": "Tag",
+        "location": {
+          "line": 1,
+          "column": 1
+        }
+      }
+    ]
+  },
+  {
+    "line": 2,
+    "elements": [
+      {
+        "start_timestamp": "2025-11-29T17:25:37.693Z",
+        "line": 3,
+        "name": "Entering a invalid zip",
+        "description": "",
+        "id": "booking;entering-a-invalid-zip",
+        "type": "scenario",
+        "keyword": "Scenario Outline",
+        "steps": [
+          {
+            "result": {
+              "duration": 4988975900,
+              "status": "passed"
+            },
+            "line": 4,
+            "name": "user is in home page to login",
+            "match": {
+              "location": "stepdefinition.tc8_invalidzipinautoquote.user_is_in_home_page_to_login()"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "duration": 2111497600,
+              "status": "passed"
+            },
+            "line": 5,
+            "name": "he enters valid mailid as \"rjsudharsen2004@gmail.com\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"rjsudharsen2004@gmail.com\"",
+                  "offset": 26
+                }
+              ],
+              "location": "stepdefinition.tc8_invalidzipinautoquote.he_enters_valid_mailid_as(java.lang.String)"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 12366334500,
+              "status": "passed"
+            },
+            "line": 6,
+            "name": "he enters valid pass as \"sudharsen\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"sudharsen\"",
+                  "offset": 24
+                }
+              ],
+              "location": "stepdefinition.tc8_invalidzipinautoquote.he_enters_valid_pass_as(java.lang.String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 2579755100,
+              "status": "passed"
+            },
+            "line": 7,
+            "name": "he selects auto quote",
+            "match": {
+              "location": "stepdefinition.tc8_invalidzipinautoquote.he_selects_auto_quote()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 6280946500,
+              "status": "passed"
+            },
+            "line": 8,
+            "name": "he enters invalid zip \"345678rfgnfgj\" and mail \"rjsudharsen2004@gmail.com\" and vehicle \"Truck\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"345678rfgnfgj\"",
+                  "offset": 22
+                },
+                {
+                  "val": "\"rjsudharsen2004@gmail.com\"",
+                  "offset": 47
+                },
+                {
+                  "val": "\"Truck\"",
+                  "offset": 87
+                }
+              ],
+              "location": "stepdefinition.tc8_invalidzipinautoquote.he_enters_invalid_zip_and_mail_and_vehicle(java.lang.String,java.lang.String,java.lang.String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "error_message": "java.lang.AssertionError: expected [Invalid zipcode entered] but found [You\u0027re almost done! Give us some information about you.]\r\n\tat org.testng.Assert.fail(Assert.java:97)\r\n\tat org.testng.Assert.assertEqualsImpl(Assert.java:136)\r\n\tat org.testng.Assert.assertEquals(Assert.java:118)\r\n\tat org.testng.Assert.assertEquals(Assert.java:575)\r\n\tat org.testng.Assert.assertEquals(Assert.java:585)\r\n\tat stepdefinition.tc8_invalidzipinautoquote.system_display_error(tc8_invalidzipinautoquote.java:75)\r\n\tat ✽.system display error(file:///C:/Users/Administrator/Documents/selenium%20demo/Insurance/features/autoquote.feature:9)\r\n",
+              "duration": 2754357100,
+              "status": "failed"
+            },
+            "line": 9,
+            "name": "system display error",
+            "match": {
+              "location": "stepdefinition.tc8_invalidzipinautoquote.system_display_error()"
+            },
+            "keyword": "Then "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@auto1"
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2025-11-29T17:26:08.816Z",
+        "line": 12,
+        "name": "Entering a invalid age",
+        "description": "",
+        "id": "booking;entering-a-invalid-age",
+        "type": "scenario",
+        "keyword": "Scenario Outline",
+        "steps": [
+          {
+            "result": {
+              "duration": 4802163000,
+              "status": "passed"
+            },
+            "line": 13,
+            "name": "user in home page to start",
+            "match": {
+              "location": "stepdefinition.tc9_invalidage.user_in_home_page_to_start()"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "duration": 2108106300,
+              "status": "passed"
+            },
+            "line": 14,
+            "name": "he types mail \"rjsudharsen2004@gmail.com\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"rjsudharsen2004@gmail.com\"",
+                  "offset": 14
+                }
+              ],
+              "location": "stepdefinition.tc9_invalidage.he_types_mail(java.lang.String)"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 10854040800,
+              "status": "passed"
+            },
+            "line": 15,
+            "name": "he types password \"sudharsen\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"sudharsen\"",
+                  "offset": 18
+                }
+              ],
+              "location": "stepdefinition.tc9_invalidage.he_types_password(java.lang.String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 2689136000,
+              "status": "passed"
+            },
+            "line": 16,
+            "name": "he selects autoquote from dropdown",
+            "match": {
+              "location": "stepdefinition.tc9_invalidage.he_selects_autoquote_from_dropdown()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 8584775200,
+              "status": "passed"
+            },
+            "line": 17,
+            "name": "he enters valid zip \"78381\" and mail \"rjsudharsen2004@gmail.com\" and vehicle \"Car\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"78381\"",
+                  "offset": 20
+                },
+                {
+                  "val": "\"rjsudharsen2004@gmail.com\"",
+                  "offset": 37
+                },
+                {
+                  "val": "\"Car\"",
+                  "offset": 77
+                }
+              ],
+              "location": "stepdefinition.tc9_invalidage.he_enters_valid_zip_and_mail_and_vehicle(java.lang.String,java.lang.String,java.lang.String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 6292961900,
+              "status": "passed"
+            },
+            "line": 18,
+            "name": "he enters invalid age \"6666\" and gender \"Male\" and driving record \"Fair\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"6666\"",
+                  "offset": 22
+                },
+                {
+                  "val": "\"Male\"",
+                  "offset": 40
+                },
+                {
+                  "val": "\"Fair\"",
+                  "offset": 66
+                }
+              ],
+              "location": "stepdefinition.tc9_invalidage.he_enters_invalid_age_and_gender_and_driving_record(java.lang.String,java.lang.String,java.lang.String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "error_message": "java.lang.AssertionError: expected [Invalid age entered] but found [Last Screen! Give us some information about your automobile.]\r\n\tat org.testng.Assert.fail(Assert.java:97)\r\n\tat org.testng.Assert.assertEqualsImpl(Assert.java:136)\r\n\tat org.testng.Assert.assertEquals(Assert.java:118)\r\n\tat org.testng.Assert.assertEquals(Assert.java:575)\r\n\tat org.testng.Assert.assertEquals(Assert.java:585)\r\n\tat stepdefinition.tc9_invalidage.system_display_age_as_error(tc9_invalidage.java:91)\r\n\tat ✽.system display age as error(file:///C:/Users/Administrator/Documents/selenium%20demo/Insurance/features/autoquote.feature:19)\r\n",
+              "duration": 2694636000,
+              "status": "failed"
+            },
+            "line": 19,
+            "name": "system display age as error",
+            "match": {
+              "location": "stepdefinition.tc9_invalidage.system_display_age_as_error()"
+            },
+            "keyword": "Then "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@auto1"
+          },
+          {
+            "name": "@auto2"
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2025-11-29T17:26:46.869Z",
+        "line": 22,
+        "name": "Making a purchase",
+        "description": "",
+        "id": "booking;making-a-purchase",
+        "type": "scenario",
+        "keyword": "Scenario Outline",
+        "steps": [
+          {
+            "result": {
+              "duration": 5032772100,
+              "status": "passed"
+            },
+            "line": 23,
+            "name": "user visits website",
+            "match": {
+              "location": "stepdefinition.tc10_detailstopurchase.user_visits_webiste()"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "duration": 2110035300,
+              "status": "passed"
+            },
+            "line": 24,
+            "name": "he enters emailid as \"rjsudharsen2004@gmail.com\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"rjsudharsen2004@gmail.com\"",
+                  "offset": 21
+                }
+              ],
+              "location": "stepdefinition.tc10_detailstopurchase.he_enters_emailid_as(java.lang.String)"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 12767183200,
+              "status": "passed"
+            },
+            "line": 25,
+            "name": "he enters password as \"sudharsen\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"sudharsen\"",
+                  "offset": 22
+                }
+              ],
+              "location": "stepdefinition.tc10_detailstopurchase.he_enters_password_as(java.lang.String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 2563422000,
+              "status": "passed"
+            },
+            "line": 26,
+            "name": "he selects auto quote to process",
+            "match": {
+              "location": "stepdefinition.tc10_detailstopurchase.he_selects_auto_quote_to_process()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 8588117200,
+              "status": "passed"
+            },
+            "line": 27,
+            "name": "he enters zipcode \"78731\" and emailid \"rjsudharsen2004@gmail.com\" and vehicle \"Car\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"78731\"",
+                  "offset": 18
+                },
+                {
+                  "val": "\"rjsudharsen2004@gmail.com\"",
+                  "offset": 38
+                },
+                {
+                  "val": "\"Car\"",
+                  "offset": 78
+                }
+              ],
+              "location": "stepdefinition.tc10_detailstopurchase.he_enters_zipcode_and_emailid_and_vehicle(java.lang.String,java.lang.String,java.lang.String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 8591457700,
+              "status": "passed"
+            },
+            "line": 28,
+            "name": "he enters age \"21\" and gender \"Male\" and Type \"Fair\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"21\"",
+                  "offset": 14
+                },
+                {
+                  "val": "\"Male\"",
+                  "offset": 30
+                },
+                {
+                  "val": "\"Fair\"",
+                  "offset": 46
+                }
+              ],
+              "location": "stepdefinition.tc10_detailstopurchase.he_enters_age_and_gender_and_Type(java.lang.String,java.lang.String,java.lang.String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 17558364400,
+              "status": "passed"
+            },
+            "line": 29,
+            "name": "he enters year \"1999\" and make and model and finanace as \"Own\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"1999\"",
+                  "offset": 15
+                },
+                {
+                  "val": "\"Own\"",
+                  "offset": 57
+                }
+              ],
+              "location": "stepdefinition.tc10_detailstopurchase.he_enters_year_and_make_and_model_and_finanace_as(java.lang.String,java.lang.String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 6485987700,
+              "status": "passed"
+            },
+            "line": 30,
+            "name": "user enters card number as \"1234 2345 3456 4567 \" and expiry as \"02\" and \"06\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"1234 2345 3456 4567 \"",
+                  "offset": 27
+                },
+                {
+                  "val": "\"02\"",
+                  "offset": 64
+                },
+                {
+                  "val": "\"06\"",
+                  "offset": 73
+                }
+              ],
+              "location": "stepdefinition.tc10_detailstopurchase.user_enters_card_number_as_and_expiry_as_and(java.lang.String,java.lang.String,java.lang.String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 281376700,
+              "status": "passed"
+            },
+            "line": 31,
+            "name": "user completes purchase quote",
+            "match": {
+              "location": "stepdefinition.tc10_detailstopurchase.user_completes_purchase_quote()"
+            },
+            "keyword": "Then "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@auto1"
+          },
+          {
+            "name": "@auto3"
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2025-11-29T17:27:50.874Z",
+        "line": 35,
+        "name": "Attempt a purchase with invalid details",
+        "description": "",
+        "id": "booking;attempt-a-purchase-with-invalid-details",
+        "type": "scenario",
+        "keyword": "Scenario Outline",
+        "steps": [
+          {
+            "result": {
+              "duration": 45032231400,
+              "status": "passed"
+            },
+            "line": 36,
+            "name": "user logged in",
+            "match": {
+              "location": "stepdefinition.tc11_invalidpurchasedetails.user_logged_in()"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "duration": 2574387100,
+              "status": "passed"
+            },
+            "line": 37,
+            "name": "he selects auto quote from dropdown selection",
+            "match": {
+              "location": "stepdefinition.tc11_invalidpurchasedetails.he_selects_auto_quote_from_dropdown_selection()"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 8585230600,
+              "status": "passed"
+            },
+            "line": 38,
+            "name": "he enters Zip and Mail and Vehicle",
+            "match": {
+              "location": "stepdefinition.tc11_invalidpurchasedetails.he_enters_Zip_and_Mail_and_Vehicle()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 8616851100,
+              "status": "passed"
+            },
+            "line": 39,
+            "name": "he selects invalid age , gender and type",
+            "match": {
+              "location": "stepdefinition.tc11_invalidpurchasedetails.he_selects_invalid_age_gender_and_type()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 17493941900,
+              "status": "passed"
+            },
+            "line": 40,
+            "name": "he enters year,make,model and finance",
+            "match": {
+              "location": "stepdefinition.tc11_invalidpurchasedetails.he_enters_invalid_year_make_model_and_finance()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 6462704600,
+              "status": "passed"
+            },
+            "line": 41,
+            "name": "user enters invalid cardnumber details",
+            "match": {
+              "location": "stepdefinition.tc11_invalidpurchasedetails.user_enters_invalid_cardnumber_details()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "error_message": "java.lang.AssertionError: expected [Purchase failed , please try again] but found [Congratulations!]\r\n\tat org.testng.Assert.fail(Assert.java:97)\r\n\tat org.testng.Assert.assertEqualsImpl(Assert.java:136)\r\n\tat org.testng.Assert.assertEquals(Assert.java:118)\r\n\tat org.testng.Assert.assertEquals(Assert.java:575)\r\n\tat org.testng.Assert.assertEquals(Assert.java:585)\r\n\tat stepdefinition.tc11_invalidpurchasedetails.system_displays_purchase_failed(tc11_invalidpurchasedetails.java:99)\r\n\tat ✽.system displays purchase failed(file:///C:/Users/Administrator/Documents/selenium%20demo/Insurance/features/autoquote.feature:42)\r\n",
+              "duration": 430653400,
+              "status": "failed"
+            },
+            "line": 42,
+            "name": "system displays purchase failed",
+            "match": {
+              "location": "stepdefinition.tc11_invalidpurchasedetails.system_displays_purchase_failed()"
+            },
+            "keyword": "Then "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@auto1"
+          },
+          {
+            "name": "@auto4"
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2025-11-29T17:29:20.092Z",
+        "line": 45,
+        "name": "User able to start new quote after entering details",
+        "description": "",
+        "id": "booking;user-able-to-start-new-quote-after-entering-details",
+        "type": "scenario",
+        "keyword": "Scenario Outline",
+        "steps": [
+          {
+            "result": {
+              "duration": 5110474200,
+              "status": "passed"
+            },
+            "line": 46,
+            "name": "user is in start page",
+            "match": {
+              "location": "stepdefinition.tc12_newquote.user_is_in_start_page()"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "duration": 23986843400,
+              "status": "passed"
+            },
+            "line": 47,
+            "name": "he logged in and enters getinstantquote details",
+            "match": {
+              "location": "stepdefinition.tc12_newquote.he_logged_in_and_enters_getinstantquote_details()"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 8585617600,
+              "status": "passed"
+            },
+            "line": 48,
+            "name": "he enters Instant Auto Quote",
+            "match": {
+              "location": "stepdefinition.tc12_newquote.he_enters_Instant_Auto_Quote()"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 14977065800,
+              "status": "passed"
+            },
+            "line": 49,
+            "name": "he enters Instant Auto Quote Last",
+            "match": {
+              "location": "stepdefinition.tc12_newquote.he_enters_Instant_Auto_Quote_Last()"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 2567325700,
+              "status": "passed"
+            },
+            "line": 50,
+            "name": "system displays to create new quote",
+            "match": {
+              "location": "stepdefinition.tc12_newquote.system_displays_to_create_new_quote()"
+            },
+            "keyword": "Then "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@auto1"
+          },
+          {
+            "name": "@auto5"
+          }
+        ]
+      }
+    ],
+    "name": "Booking",
+    "description": "",
+    "id": "booking",
+    "keyword": "Feature",
+    "uri": "file:features/autoquote.feature",
+    "tags": [
+      {
+        "name": "@auto1",
+        "type": "Tag",
+        "location": {
+          "line": 1,
+          "column": 1
+        }
+      }
+    ]
+  },
+  {
+    "line": 2,
+    "elements": [
+      {
+        "start_timestamp": "2025-11-29T17:30:15.338Z",
+        "line": 3,
+        "name": "Login with valid values",
+        "description": "",
+        "id": "login-user;login-with-valid-values",
+        "type": "scenario",
+        "keyword": "Scenario Outline",
+        "steps": [
+          {
+            "result": {
+              "duration": 3015096200,
+              "status": "passed"
+            },
+            "line": 4,
+            "name": "user is in login npage",
+            "match": {
+              "location": "stepdefinition.tc1_validlogin.user_is_in_login_npage()"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "duration": 2111677500,
+              "status": "passed"
+            },
+            "line": 5,
+            "name": "he enters email as \"rjsudharsen2004@gmail.com\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"rjsudharsen2004@gmail.com\"",
+                  "offset": 19
+                }
+              ],
+              "location": "stepdefinition.tc1_validlogin.he_enters_email_as(java.lang.String)"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 2081524000,
+              "status": "passed"
+            },
+            "line": 6,
+            "name": "password as \"sudharsen\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"sudharsen\"",
+                  "offset": 12
+                }
+              ],
+              "location": "stepdefinition.tc1_validlogin.password_as(java.lang.String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 6794567700,
+              "status": "passed"
+            },
+            "line": 7,
+            "name": "when he selects details",
+            "match": {
+              "location": "stepdefinition.tc1_validlogin.when_he_selects_details()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 292998800,
+              "status": "passed"
+            },
+            "line": 8,
+            "name": "system displays the details of user",
+            "match": {
+              "location": "stepdefinition.tc1_validlogin.system_displays_the_details_of_user()"
+            },
+            "keyword": "Then "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@login1"
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2025-11-29T17:30:29.653Z",
+        "line": 10,
+        "name": "Login with invalid values",
+        "description": "",
+        "id": "login-user;login-with-invalid-values",
+        "type": "scenario",
+        "keyword": "Scenario Outline",
+        "steps": [
+          {
+            "result": {
+              "duration": 2989628200,
+              "status": "passed"
+            },
+            "line": 11,
+            "name": "user in login page",
+            "match": {
+              "location": "stepdefinition.tc2_invalidlogin.user_in_login_page()"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "duration": 2114110000,
+              "status": "passed"
+            },
+            "line": 12,
+            "name": "he enters invalid email as \"testing@@@@gmail.com\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"testing@@@@gmail.com\"",
+                  "offset": 27
+                }
+              ],
+              "location": "stepdefinition.tc2_invalidlogin.he_enters_invalid_email_as(java.lang.String)"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 2075560600,
+              "status": "passed"
+            },
+            "line": 13,
+            "name": "invalid password as \"!@#$%^\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"!@#$%^\"",
+                  "offset": 20
+                }
+              ],
+              "location": "stepdefinition.tc2_invalidlogin.invalid_password_as(java.lang.String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 10382961200,
+              "status": "passed"
+            },
+            "line": 14,
+            "name": "when he click details",
+            "match": {
+              "location": "stepdefinition.tc2_invalidlogin.when_he_click_details()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "error_message": "java.lang.AssertionError: expected [Non-existing email,please try again] but found [Sudharsen R J]\r\n\tat org.testng.Assert.fail(Assert.java:97)\r\n\tat org.testng.Assert.assertEqualsImpl(Assert.java:136)\r\n\tat org.testng.Assert.assertEquals(Assert.java:118)\r\n\tat org.testng.Assert.assertEquals(Assert.java:575)\r\n\tat org.testng.Assert.assertEquals(Assert.java:585)\r\n\tat stepdefinition.tc2_invalidlogin.system_displays_the_error_message(tc2_invalidlogin.java:65)\r\n\tat ✽.system displays the error message(file:///C:/Users/Administrator/Documents/selenium%20demo/Insurance/features/login.feature:15)\r\n",
+              "duration": 391006100,
+              "status": "failed"
+            },
+            "line": 15,
+            "name": "system displays the error message",
+            "match": {
+              "location": "stepdefinition.tc2_invalidlogin.system_displays_the_error_message()"
+            },
+            "keyword": "Then "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@login1"
+          },
+          {
+            "name": "@login2"
+          }
+        ]
+      }
+    ],
+    "name": "Login user",
+    "description": "",
+    "id": "login-user",
+    "keyword": "Feature",
+    "uri": "file:features/login.feature",
+    "tags": [
+      {
+        "name": "@login1",
+        "type": "Tag",
+        "location": {
+          "line": 1,
+          "column": 1
+        }
+      }
+    ]
+  },
+  {
+    "line": 2,
+    "elements": [
+      {
+        "start_timestamp": "2025-11-29T17:30:47.626Z",
+        "line": 3,
+        "name": "User registers with valid details",
+        "description": "",
+        "id": "registering-user;user-registers-with-valid-details",
+        "type": "scenario",
+        "keyword": "Scenario Outline",
+        "steps": [
+          {
+            "result": {
+              "duration": 9754197500,
+              "status": "passed"
+            },
+            "line": 4,
+            "name": "when user is in account page",
+            "match": {
+              "location": "stepdefinition.tc3_validregister.when_user_is_in_account_page()"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "duration": 2086150300,
+              "status": "passed"
+            },
+            "line": 5,
+            "name": "he enters  firstname \"Sam\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"Sam\"",
+                  "offset": 21
+                }
+              ],
+              "location": "stepdefinition.tc3_validregister.he_enters_firstname(java.lang.String)"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 2078032900,
+              "status": "passed"
+            },
+            "line": 6,
+            "name": "enter lastname \"Hilfigers\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"Hilfigers\"",
+                  "offset": 15
+                }
+              ],
+              "location": "stepdefinition.tc3_validregister.enter_lastname(java.lang.String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 2078584400,
+              "status": "passed"
+            },
+            "line": 7,
+            "name": "enter date of birth as \"02/07/2001\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"02/07/2001\"",
+                  "offset": 23
+                }
+              ],
+              "location": "stepdefinition.tc3_validregister.enter_date_of_birth_as(java.lang.String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 2085042300,
+              "status": "passed"
+            },
+            "line": 8,
+            "name": "enter email",
+            "match": {
+              "location": "stepdefinition.tc3_validregister.enter_email()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 2071065500,
+              "status": "passed"
+            },
+            "line": 9,
+            "name": "enter mailing address \"Majestic\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"Majestic\"",
+                  "offset": 22
+                }
+              ],
+              "location": "stepdefinition.tc3_validregister.enter_mailing_address(java.lang.String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 2074439300,
+              "status": "passed"
+            },
+            "line": 10,
+            "name": "enter city \"Birmingham\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"Birmingham\"",
+                  "offset": 11
+                }
+              ],
+              "location": "stepdefinition.tc3_validregister.enter_city(java.lang.String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 2153940700,
+              "status": "passed"
+            },
+            "line": 11,
+            "name": "select state as \"Alabama\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"Alabama\"",
+                  "offset": 16
+                }
+              ],
+              "location": "stepdefinition.tc3_validregister.select_state_as(java.lang.String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 2069568700,
+              "status": "passed"
+            },
+            "line": 12,
+            "name": "enter postcode \"35212\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"35212\"",
+                  "offset": 15
+                }
+              ],
+              "location": "stepdefinition.tc3_validregister.enter_postcode(java.lang.String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 2157654600,
+              "status": "passed"
+            },
+            "line": 13,
+            "name": "enter password \"jerry@123\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"jerry@123\"",
+                  "offset": 15
+                }
+              ],
+              "location": "stepdefinition.tc3_validregister.enter_password(java.lang.String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 7057293700,
+              "status": "passed"
+            },
+            "line": 14,
+            "name": "system displays successful account creation page",
+            "match": {
+              "location": "stepdefinition.tc3_validregister.system_displays_successful_account_creation_page()"
+            },
+            "keyword": "Then "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@register1"
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2025-11-29T17:31:23.322Z",
+        "line": 17,
+        "name": "User registers with invalid details",
+        "description": "",
+        "id": "registering-user;user-registers-with-invalid-details",
+        "type": "scenario",
+        "keyword": "Scenario Outline",
+        "steps": [
+          {
+            "result": {
+              "duration": 6762183900,
+              "status": "passed"
+            },
+            "line": 18,
+            "name": "when user in create new page",
+            "match": {
+              "location": "stepdefinition.tc4_invalidregister.when_user_in_create_new_page()"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "duration": 2100478200,
+              "status": "passed"
+            },
+            "line": 19,
+            "name": "he enters invalid firstname \"123456tghj\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"123456tghj\"",
+                  "offset": 28
+                }
+              ],
+              "location": "stepdefinition.tc4_invalidregister.he_enters_invalid_firstname(java.lang.String)"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 2072631100,
+              "status": "passed"
+            },
+            "line": 20,
+            "name": "enter invalid lastname as \"4edfghu8\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"4edfghu8\"",
+                  "offset": 26
+                }
+              ],
+              "location": "stepdefinition.tc4_invalidregister.enter_invalid_lastname_as(java.lang.String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 2079403500,
+              "status": "passed"
+            },
+            "line": 21,
+            "name": "enter invalid dob as \"21/80/12344\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"21/80/12344\"",
+                  "offset": 21
+                }
+              ],
+              "location": "stepdefinition.tc4_invalidregister.enter_invalid_dob_as(java.lang.String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 2088764700,
+              "status": "passed"
+            },
+            "line": 22,
+            "name": "enter invalid mail",
+            "match": {
+              "location": "stepdefinition.tc4_invalidregister.enter_invalid_mail()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 2087038100,
+              "status": "passed"
+            },
+            "line": 23,
+            "name": "enter invalid mailing address as \"3ewsxcvhikrtghjk\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"3ewsxcvhikrtghjk\"",
+                  "offset": 33
+                }
+              ],
+              "location": "stepdefinition.tc4_invalidregister.enter_invalid_mailing_address_as(java.lang.String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 2065695000,
+              "status": "passed"
+            },
+            "line": 24,
+            "name": "enter invalid city as \"karur\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"karur\"",
+                  "offset": 22
+                }
+              ],
+              "location": "stepdefinition.tc4_invalidregister.enter_invalid_city_as(java.lang.String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 2137457300,
+              "status": "passed"
+            },
+            "line": 25,
+            "name": "select invalid state as \"Texas\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"Texas\"",
+                  "offset": 24
+                }
+              ],
+              "location": "stepdefinition.tc4_invalidregister.select_invalid_state_as(java.lang.String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 2072039100,
+              "status": "passed"
+            },
+            "line": 26,
+            "name": "enter invalid pincode as \"rfgbnji\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"rfgbnji\"",
+                  "offset": 25
+                }
+              ],
+              "location": "stepdefinition.tc4_invalidregister.enter_invalid_pincode_as(java.lang.String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 2156088900,
+              "status": "passed"
+            },
+            "line": 27,
+            "name": "enter invalid password as \"vbgftb@@@@\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"vbgftb@@@@\"",
+                  "offset": 26
+                }
+              ],
+              "location": "stepdefinition.tc4_invalidregister.enter_invalid_password_as(java.lang.String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "error_message": "java.lang.AssertionError: expected [Invalid register credentails] but found [Thank you for signup!]\r\n\tat org.testng.Assert.fail(Assert.java:97)\r\n\tat org.testng.Assert.assertEqualsImpl(Assert.java:136)\r\n\tat org.testng.Assert.assertEquals(Assert.java:118)\r\n\tat org.testng.Assert.assertEquals(Assert.java:575)\r\n\tat org.testng.Assert.assertEquals(Assert.java:585)\r\n\tat stepdefinition.tc4_invalidregister.system_display_the_error_message_as_invalid_credentials(tc4_invalidregister.java:97)\r\n\tat ✽.system display the error message as invalid credentials(file:///C:/Users/Administrator/Documents/selenium%20demo/Insurance/features/register.feature:28)\r\n",
+              "duration": 6890484000,
+              "status": "failed"
+            },
+            "line": 28,
+            "name": "system display the error message as invalid credentials",
+            "match": {
+              "location": "stepdefinition.tc4_invalidregister.system_display_the_error_message_as_invalid_credentials()"
+            },
+            "keyword": "Then "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@register1"
+          },
+          {
+            "name": "@register2"
+          }
+        ]
+      }
+    ],
+    "name": "Registering user",
+    "description": "",
+    "id": "registering-user",
+    "keyword": "Feature",
+    "uri": "file:features/register.feature",
+    "tags": [
+      {
+        "name": "@register1",
+        "type": "Tag",
+        "location": {
+          "line": 1,
+          "column": 1
+        }
+      }
+    ]
+  }
+]
